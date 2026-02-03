@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="13" passed="11" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-03T13:27:04 IST" name="OFS_Project Suite" finished-at="2026-02-03T13:31:47 IST" duration-ms="283149">
+    <groups>
+    </groups>
+    <test started-at="2026-02-03T13:27:04 IST" name="All Tests" finished-at="2026-02-03T13:31:47 IST" duration-ms="283149">
+      <class name="test.ManageBatchesTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ManageBatchesTest@7a5ceedd]" started-at="2026-02-03T13:27:43 IST" name="setup" finished-at="2026-02-03T13:28:08 IST" duration-ms="25235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="ManageBatchesPageTest()[pri:1, instance:test.ManageBatchesTest@7a5ceedd]" started-at="2026-02-03T13:28:08 IST" name="ManageBatchesPageTest" finished-at="2026-02-03T13:28:16 IST" duration-ms="8019" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ManageBatchesPageTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ManageBatchesTest@7a5ceedd]" started-at="2026-02-03T13:28:17 IST" name="tearDown" finished-at="2026-02-03T13:28:18 IST" duration-ms="1418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ManageBatchesTest@7a5ceedd]" started-at="2026-02-03T13:28:18 IST" name="setup" finished-at="2026-02-03T13:28:22 IST" duration-ms="4193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="viewBatchTest()[pri:2, instance:test.ManageBatchesTest@7a5ceedd]" started-at="2026-02-03T13:28:22 IST" name="viewBatchTest" finished-at="2026-02-03T13:28:24 IST" duration-ms="1882" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewBatchTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ManageBatchesTest@7a5ceedd]" started-at="2026-02-03T13:28:24 IST" name="tearDown" finished-at="2026-02-03T13:28:26 IST" duration-ms="2186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.ManageBatchesTest -->
+      <class name="test.ManageLoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ManageLoginTest@5b799640]" started-at="2026-02-03T13:28:55 IST" name="setup" finished-at="2026-02-03T13:29:20 IST" duration-ms="25522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyStudentLoginActivation()[pri:0, instance:test.ManageLoginTest@5b799640]" started-at="2026-02-03T13:29:20 IST" name="verifyStudentLoginActivation" finished-at="2026-02-03T13:29:23 IST" duration-ms="3181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStudentLoginActivation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ManageLoginTest@5b799640]" started-at="2026-02-03T13:29:23 IST" name="tearDown" finished-at="2026-02-03T13:29:25 IST" duration-ms="1193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.ManageLoginTest -->
+      <class name="test.ViewRescheduleFeedbackTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ViewRescheduleFeedbackTest@4e5ed836]" started-at="2026-02-03T13:31:10 IST" name="setup" finished-at="2026-02-03T13:31:35 IST" duration-ms="25539" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="viewRescheduleFeedbackTest()[pri:0, instance:test.ViewRescheduleFeedbackTest@4e5ed836]" started-at="2026-02-03T13:31:35 IST" name="viewRescheduleFeedbackTest" finished-at="2026-02-03T13:31:45 IST" duration-ms="10368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewRescheduleFeedbackTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ViewRescheduleFeedbackTest@4e5ed836]" started-at="2026-02-03T13:31:45 IST" name="tearDown" finished-at="2026-02-03T13:31:47 IST" duration-ms="1569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.ViewRescheduleFeedbackTest -->
+      <class name="test.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@76494737]" started-at="2026-02-03T13:27:04 IST" name="setup" finished-at="2026-02-03T13:27:10 IST" duration-ms="5994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:test.LoginTest@76494737]" started-at="2026-02-03T13:27:10 IST" name="verifyLogin" data-provider="loginData" finished-at="2026-02-03T13:27:11 IST" duration-ms="988" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[40113]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[789456]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[January 2026]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@76494737]" started-at="2026-02-03T13:27:11 IST" name="tearDown" finished-at="2026-02-03T13:27:13 IST" duration-ms="1592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@76494737]" started-at="2026-02-03T13:27:13 IST" name="setup" finished-at="2026-02-03T13:27:17 IST" duration-ms="4534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:test.LoginTest@76494737]" started-at="2026-02-03T13:27:17 IST" name="verifyLogin" data-provider="loginData" finished-at="2026-02-03T13:27:23 IST" duration-ms="5760" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[40113]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[January 2026]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Login failed for Course Coordinator expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Login failed for Course Coordinator expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at test.LoginTest.verifyLogin(LoginTest.java:25)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@76494737]" started-at="2026-02-03T13:27:23 IST" name="tearDown" finished-at="2026-02-03T13:27:25 IST" duration-ms="1357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@76494737]" started-at="2026-02-03T13:27:25 IST" name="setup" finished-at="2026-02-03T13:27:29 IST" duration-ms="4254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:test.LoginTest@76494737]" started-at="2026-02-03T13:27:29 IST" name="verifyLogin" data-provider="loginData" finished-at="2026-02-03T13:27:35 IST" duration-ms="5590" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[401135]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[789456]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[January 2026]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Login failed for Course Coordinator expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Login failed for Course Coordinator expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at test.LoginTest.verifyLogin(LoginTest.java:25)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@76494737]" started-at="2026-02-03T13:27:35 IST" name="tearDown" finished-at="2026-02-03T13:27:36 IST" duration-ms="1366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.LoginTest -->
+      <class name="test.ManageFacultyTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ManageFacultyTest@4201c465]" started-at="2026-02-03T13:28:26 IST" name="setup" finished-at="2026-02-03T13:28:52 IST" duration-ms="25508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="ManageBatchesPageTest()[pri:0, instance:test.ManageFacultyTest@4201c465]" started-at="2026-02-03T13:28:52 IST" name="ManageBatchesPageTest" finished-at="2026-02-03T13:28:53 IST" duration-ms="1373" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ManageBatchesPageTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ManageFacultyTest@4201c465]" started-at="2026-02-03T13:28:53 IST" name="tearDown" finished-at="2026-02-03T13:28:55 IST" duration-ms="1524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.ManageFacultyTest -->
+      <class name="test.ResheduleFeedbackTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ResheduleFeedbackTest@6cb107fd]" started-at="2026-02-03T13:29:25 IST" name="setup" finished-at="2026-02-03T13:29:29 IST" duration-ms="4402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="resheduleFeedback()[pri:0, instance:test.ResheduleFeedbackTest@6cb107fd]" started-at="2026-02-03T13:29:29 IST" name="resheduleFeedback" finished-at="2026-02-03T13:29:34 IST" duration-ms="4642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resheduleFeedback -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ResheduleFeedbackTest@6cb107fd]" started-at="2026-02-03T13:29:34 IST" name="tearDown" finished-at="2026-02-03T13:29:35 IST" duration-ms="1340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.ResheduleFeedbackTest -->
+      <class name="test.ViewCoursePlanTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ViewCoursePlanTest@2ab4bc72]" started-at="2026-02-03T13:30:42 IST" name="setup" finished-at="2026-02-03T13:31:07 IST" duration-ms="25085" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="viewCoursePlanTest()[pri:0, instance:test.ViewCoursePlanTest@2ab4bc72]" started-at="2026-02-03T13:31:07 IST" name="viewCoursePlanTest" finished-at="2026-02-03T13:31:08 IST" duration-ms="1415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewCoursePlanTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ViewCoursePlanTest@2ab4bc72]" started-at="2026-02-03T13:31:08 IST" name="tearDown" finished-at="2026-02-03T13:31:10 IST" duration-ms="1392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.ViewCoursePlanTest -->
+      <class name="test.StudentPageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.StudentPageTest@3de8f619]" started-at="2026-02-03T13:30:06 IST" name="setup" finished-at="2026-02-03T13:30:32 IST" duration-ms="25196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyStudentManagementFlow()[pri:0, instance:test.StudentPageTest@3de8f619]" started-at="2026-02-03T13:30:32 IST" name="verifyStudentManagementFlow" finished-at="2026-02-03T13:30:40 IST" duration-ms="8849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStudentManagementFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.StudentPageTest@3de8f619]" started-at="2026-02-03T13:30:40 IST" name="tearDown" finished-at="2026-02-03T13:30:42 IST" duration-ms="1246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.StudentPageTest -->
+      <class name="test.ScheduleFeedbackTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ScheduleFeedbackTest@710636b0]" started-at="2026-02-03T13:29:35 IST" name="setup" finished-at="2026-02-03T13:30:00 IST" duration-ms="25428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyScheduleFeedback()[pri:0, instance:test.ScheduleFeedbackTest@710636b0]" started-at="2026-02-03T13:30:00 IST" name="verifyScheduleFeedback" finished-at="2026-02-03T13:30:05 IST" duration-ms="4886" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyScheduleFeedback -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ScheduleFeedbackTest@710636b0]" started-at="2026-02-03T13:30:05 IST" name="tearDown" finished-at="2026-02-03T13:30:06 IST" duration-ms="1111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.ScheduleFeedbackTest -->
+      <class name="test.LogoutTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LogoutTest@5965d37]" started-at="2026-02-03T13:27:36 IST" name="setup" finished-at="2026-02-03T13:27:41 IST" duration-ms="4462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="logoutTest()[pri:0, instance:test.LogoutTest@5965d37]" started-at="2026-02-03T13:27:41 IST" name="logoutTest" finished-at="2026-02-03T13:27:42 IST" duration-ms="1102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LogoutTest@5965d37]" started-at="2026-02-03T13:27:42 IST" name="tearDown" finished-at="2026-02-03T13:27:43 IST" duration-ms="1449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.LogoutTest -->
+    </test> <!-- All Tests -->
+  </suite> <!-- OFS_Project Suite -->
+</testng-results>
